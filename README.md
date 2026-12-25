@@ -1,4 +1,5 @@
 # Abdulilah Al-Dailami
+عبدالإله الديلمي — مشرف ومراقب موقع إنشاءات وبنية تحتية في الرياض، بخبرة ميدانية تتجاوز 15 عاماً، وباحث ومطوّر في الذكاء الاصطناعي وتقنيات الإنشاءات.
 
 Construction & Infrastructure Site Supervisor based in Riyadh, Saudi Arabia, with more than 15 years of field experience.
 
