@@ -46,6 +46,7 @@ Blog: https://dylmi.blogspot.com
 - Professional page: https://muse.ai/s/bdl-lh-ldylmy-bz6qxfyxhb7bxd/eZJ_11rdlOsNgkPeKAoje62DtUZD4GfGuiHgEbo1OXg
 
 - ORCID: https://orcid.org/0009-0003-8297-3817
+-  Hugging Face: https://huggingface.co/abdulilahaldailami
 
 
 ## Case study / دراسة الحالة
