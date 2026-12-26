@@ -46,3 +46,10 @@ Blog: https://dylmi.blogspot.com
 - Professional page: https://muse.ai/s/bdl-lh-ldylmy-bz6qxfyxhb7bxd/eZJ_11rdlOsNgkPeKAoje62DtUZD4GfGuiHgEbo1OXg
 
 - ORCID: https://orcid.org/0009-0003-8297-3817
+
+
+## Case study / دراسة الحالة
+
+- **دراسة حالة — المشرف الذكي: من ملاحظات الموقع إلى تقرير يومي** — Abdulilah Al-Dailami / عبدالإله الديلمي، 25 December 2026.
+- DOI: [10.5281/zenodo.25655584](https://doi.org/10.5281/zenodo.25655584)
+- Citation / صيغة الاقتباس: Al-Dailami, A. (2026). دراسة حالة — المشرف الذكي: من ملاحظات الموقع إلى تقرير يومي. Zenodo. https://doi.org/10.5281/zenodo.25655584
