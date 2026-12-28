@@ -1,56 +1,41 @@
-# Abdulilah Al-Dailami
-عبدالإله الديلمي — مشرف ومراقب موقع إنشاءات وبنية تحتية في الرياض، بخبرة ميدانية تتجاوز 15 عاماً، وباحث ومطوّر في الذكاء الاصطناعي وتقنيات الإنشاءات.
+# Abdulilah Al-Dailami | عبدالإله الديلمي
 
-Construction & Infrastructure Site Supervisor based in Riyadh, Saudi Arabia, with more than 15 years of field experience.
+Researcher & Developer in Construction and Infrastructure | باحث ومطور في الإنشاءات والبنية التحتية
+
+Independent researcher and developer focused on construction and infrastructure, with interests in construction technology, artificial intelligence in construction, BIM, digital twins, and digital field documentation.
+
+باحث ومطور مستقل في مجال الإنشاءات والبنية التحتية، يهتم بتقنيات البناء والذكاء الاصطناعي في الإنشاءات ونمذجة معلومات البناء والتوائم الرقمية والتوثيق الميداني الرقمي.
 
 My field work covers structural construction, finishing, road maintenance, infrastructure projects and sanitary sewer networks, together with site supervision, field operations and progress monitoring.
 
-Alongside my field work, I research and develop practical ways to bring construction technology and artificial intelligence to site teams — tools that start simple in the hands of site people and grow with them, so field documentation becomes live evidence that supports decisions.
+Alongside my field work, I research and develop practical ways to bring construction technology and artificial intelligence to site teams — tools that start simple in the hands of site people and grow into reliable, data-driven workflows for engineers and project managers.
 
-## Fields of experience
+## Specialties
 
-- Structural Construction
-- Road Maintenance
-- Infrastructure Projects
-- Sanitary Sewer Networks
-- Site Supervision
-- Field Operations and Progress Monitoring
-- Construction Technology and Artificial Intelligence
+- Construction and Infrastructure
+- Construction Technology
+- Artificial Intelligence in Construction
+- Building Information Modeling (BIM)
+- Digital Twins
+- Digital Field Documentation
+- Practical Research and Development
 
-## Initiatives
+## Current initiatives
 
-### Al-Moshrif Al-Thaki — The Smart Supervisor
+- **"Smart Supervisor" (المشرف الذكي)** — a field-documentation system that turns site observations into structured daily reports.
+- **"Site AI" (ذكاء الموقع)** — a mobile-first Arabic AI assistant for site engineers, supervisors, technicians and inspectors.
+- **"Site Vocabulary" (معجم الموقع)** — a multilingual site-communication dictionary for construction teams, built from the words actually used on site.
 
-A ready product: an Arabic, phone-first assistant that turns a site supervisor's spoken notes and GPS-documented photos into a daily report that is reviewed before saving, follows up open notes until they are closed, and produces a PDF carrying the company identity.
-https://almoshref-althaki.floot.app/
+## Connect
 
-### Field Insight
-
-An initiative for evaluating construction technologies and products in the field in Saudi Arabia, with a team of four whose combined field experience totals 83 years. Packages: First Look, Field Study and Site Trial.
-https://field-insight.floot.app
-
-### Mirsad
-
-A private technical initiative for tracking construction-technology companies and their follow-ups. It is for personal use; its records are private and are not published here.
-
-## Writing
-
-I write professional articles on construction technology and artificial intelligence on site. These are professional articles, not peer-reviewed research.
-Blog: https://dylmi.blogspot.com
-
-## Links
-
-- Website: https://abdulilah-dailami.floot.app
 - LinkedIn: https://www.linkedin.com/in/dylmi77
-- Blog: https://dylmi.blogspot.com
-- Professional page: https://muse.ai/s/bdl-lh-ldylmy-bz6qxfyxhb7bxd/eZJ_11rdlOsNgkPeKAoje62DtUZD4GfGuiHgEbo1OXg
-
 - ORCID: https://orcid.org/0009-0003-8297-3817
--  Hugging Face: https://huggingface.co/abdulilahaldailami
-
-
-## Case study / دراسة الحالة
-
-- **دراسة حالة — المشرف الذكي: من ملاحظات الموقع إلى تقرير يومي** — Abdulilah Al-Dailami / عبدالإله الديلمي، 25 December 2026.
-- DOI: [10.5281/zenodo.25655584](https://doi.org/10.5281/zenodo.25655584)
-- Citation / صيغة الاقتباس: Al-Dailami, A. (2026). دراسة حالة — المشرف الذكي: من ملاحظات الموقع إلى تقرير يومي. Zenodo. https://doi.org/10.5281/zenodo.25655584
+- GitHub: https://github.com/abdulilahaldailami
+- GitLab: https://gitlab.com/abdulilahaldailami
+- Hugging Face: https://huggingface.co/abdulilahaldailami
+- Blog: https://dylmi.blogspot.com
+- Academia.edu: https://independent.academia.edu/AbdulilahAlDailami
+- OSF: https://osf.io/w76bx/
+- Zenodo: https://doi.org/10.5281/zenodo.25700623
+- Zenodo: https://doi.org/10.5281/zenodo.25655584
+- Email: dylmi77@gmail.com
