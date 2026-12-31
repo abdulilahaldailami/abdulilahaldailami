@@ -39,3 +39,4 @@ Alongside my field work, I research and develop practical ways to bring construc
 - Zenodo: https://doi.org/10.5281/zenodo.25700623
 - Zenodo: https://doi.org/10.5281/zenodo.25655584
 - Email: dylmi77@gmail.com
+- Dailami Tech: https://abdulilah-dailami.floot.app
